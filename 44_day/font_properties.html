@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Font Properties</title>
+    <style type="text/css">
+        html{
+            font-size: 90px;
+        }
+
+        h1{
+            color: blue;
+            font-weight: bold;
+            font-size: 20px;
+            font-family: Helvetica, sans-serif;
+            font-weight: lighter;
+            text-align: center;
+        }
+
+        h2.parent{
+            font-size: 2em;/*from parent 40px*/
+            font-family: "Times New Roman", sans-serif;
+        }
+
+        h2.root{
+            font-size: 2rem;/*from root 180px*/
+        }
+
+        #pixel{
+            font-size: 20px;
+        }
+
+        #point{
+            font-size: 20pt;
+        }
+
+        #em{
+            font-size: 1em;
+        }
+
+        #rem{
+            font-size: 1rem;
+        }
+
+        footer{
+            font-size: 12pt;
+        }
+
+        html{
+            font-size: xx-large;
+        }
+    </style>
+</head>
+<body>
+    <h1>Hello</h1>
+    <footer>
+        <h2 class="parent">Hello</h2>
+        <h2 class="root">Hello</h2>
+    </footer>
+    <hr />
+    <p id="pixel">1 Pixel is 1/96 of an Inch</p>
+    <p id="point">1 Point is 1/72 of an Inch</p>
+    <footer>
+        <p id="em">1em is 100% the size of the parent element</p>
+        <p id="rem">1rem is 100% the size of the root element</p>
+    </footer>
+
+</body>
+</html>
